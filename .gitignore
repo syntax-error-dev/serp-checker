@@ -1,0 +1,16 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env*
+*.db*
+*.sqlite*
+*.zip
+*.xlsx
+*.xlsm
+*.csv
+!serpcheck/demo/*.csv
+debug/
