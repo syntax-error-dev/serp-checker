@@ -14,3 +14,13 @@ dist/
 *.csv
 !serpcheck/demo/*.csv
 debug/
+*.log
+*.pem
+*.key
+*.p12
+*.tar
+*.tar.gz
+*.7z
+*.bundle
+credentials.json
+.aws/
